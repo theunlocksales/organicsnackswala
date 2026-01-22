@@ -1,0 +1,621 @@
+<file path="index.html">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Snacks Wala - Premium 100% Organic Healthy Products | Indore</title>
+    <meta name="description" content="Indore's trusted source for 100% organic handcrafted laddus. Meethi, Gond, Sott, Khajur Ke Laddu. Premium quality, zero compromise on health.">
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Language Toggle -->
+<div class="language-toggle">
+    <button onclick="toggleLanguage()" id="langBtn" class="lang-btn">
+        <span class="lang-icon">🌐</span>
+        <span id="langText">हिंदी</span>
+    </button>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <div class="logo" onclick="window.location.href='index.html'">
+            <span data-en="Organic" data-hi="ऑर्गेनिक">Organic</span> 
+            <span class="accent" data-en="Snacks Wala" data-hi="स्नैक्स वाला">Snacks Wala</span>
+        </div>
+        
+        <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active" data-en="Home" data-hi="होम">Home</a></li>
+            <li><a href="products.html" data-en="Products" data-hi="उत्पाद">Products</a></li>
+            <li><a href="about.html" data-en="About Us" data-hi="हमारे बारे में">About Us</a></li>
+            <li><a href="contact.html" data-en="Contact" data-hi="संपर्क करें">Contact</a></li>
+            <li><a href="#bookingSection" class="booking-link" data-en="Book Now" data-hi="अभी बुक करें">Book Now</a></li>
+        </ul>
+
+        <div class="cart-icon" onclick="openCart()">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <div class="hero-badge animate-float" data-en="✨ 100% Organic • Premium Quality • Zero Compromise ✨" data-hi="✨ 100% जैविक • प्रीमियम गुणवत्ता • कोई समझौता नहीं ✨">
+            ✨ 100% Organic • Premium Quality • Zero Compromise ✨
+        </div>
+        <h1 class="hero-title" data-en="Welcome to Organic Snacks Wala" data-hi="ऑर्गेनिक स्नैक्स वाला में आपका स्वागत है">
+            Welcome to Organic Snacks Wala
+        </h1>
+        <p class="hero-tagline" data-en="Choose HEALTH Over Money" data-hi="पैसे से ज्यादा स्वास्थ्य चुनें">
+            Choose HEALTH Over Money
+        </p>
+        <p class="hero-description" data-en="Indore's trusted source for premium handcrafted organic laddus. Made with pure, natural ingredients for your complete wellness and vitality." data-hi="इंदौर का विश्वसनीय स्रोत प्रीमियम हस्तनिर्मित जैविक लड्डू के लिए। आपकी संपूर्ण सेहत और जीवन शक्ति के लिए शुद्ध, प्राकृतिक सामग्री से बनाया गया।">
+            Indore's trusted source for premium handcrafted organic laddus. Made with pure, natural ingredients for your complete wellness and vitality.
+        </p>
+        <div class="hero-buttons">
+            <button class="btn btn-primary" onclick="window.location.href='products.html'">
+                <span data-en="Explore Products" data-hi="उत्पाद देखें">Explore Products</span>
+            </button>
+            <button class="btn btn-secondary" onclick="scrollToBooking()">
+                <span data-en="Book Now" data-hi="अभी बुक करें">Book Now</span>
+            </button>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span>↓</span>
+    </div>
+</section>
+
+<!-- Philosophy Section -->
+<section class="philosophy">
+    <div class="container">
+        <div class="philosophy-content animate-on-scroll">
+            <h2 class="section-title" data-en="Our Philosophy" data-hi="हमारा दर्शन">Our Philosophy</h2>
+            <p class="philosophy-text" data-en="In today's world, everyone wants everything at the lowest cost. But if you truly want to focus on your health and well-being..." data-hi="आज की दुनिया में, हर कोई सब कुछ सबसे कम कीमत पर चाहता है। लेकिन अगर आप वास्तव में अपने स्वास्थ्य और कल्याण पर ध्यान केंद्रित करना चाहते हैं...">
+                In today's world, everyone wants everything at the lowest cost. But if you truly want to focus on your health and well-being...
+            </p>
+            <div class="philosophy-highlight" data-en="DON'T LOOK AT THE PRICES!" data-hi="कीमतों पर मत देखो!">
+                DON'T LOOK AT THE PRICES!
+            </div>
+            <p class="philosophy-description" data-en="We believe your health is your greatest wealth. That's why we use only the finest organic ingredients, sourced directly from certified farmers, ensuring zero pesticides, zero additives, and 100% purity in every bite." data-hi="हम मानते हैं कि आपका स्वास्थ्य आपकी सबसे बड़ी संपत्ति है। इसलिए हम केवल बेहतरीन जैविक सामग्री का उपयोग करते हैं, जो सीधे प्रमाणित किसानों से प्राप्त की जाती है, जिससे शून्य कीटनाशक, शून्य योजक, और हर बाइट में 100% शुद्धता सुनिश्चित होती है।">
+                We believe your health is your greatest wealth. That's why we use only the finest organic ingredients, sourced directly from certified farmers, ensuring zero pesticides, zero additives, and 100% purity in every bite.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Indicators -->
+<section class="trust-section">
+    <div class="container">
+        <div class="trust-grid">
+            <div class="trust-item animate-on-scroll">
+                <div class="trust-icon">✓</div>
+                <h3 data-en="100% Certified Organic" data-hi="100% प्रमाणित जैविक">100% Certified Organic</h3>
+                <p data-en="No pesticides, no chemicals, pure natural goodness" data-hi="कोई कीटनाशक नहीं, कोई रसायन नहीं, शुद्ध प्राकृतिक अच्छाई">No pesticides, no chemicals, pure natural goodness</p>
+            </div>
+            <div class="trust-item animate-on-scroll">
+                <div class="trust-icon">⭐</div>
+                <h3 data-en="Years of Excellence" data-hi="वर्षों की उत्कृष्टता">Years of Excellence</h3>
+                <p data-en="Established brand trusted across India" data-hi="भारत भर में विश्वसनीय स्थापित ब्रांड">Established brand trusted across India</p>
+            </div>
+            <div class="trust-item animate-on-scroll">
+                <div class="trust-icon">🚚</div>
+                <h3 data-en="Fast Delivery" data-hi="तेज़ डिलीवरी">Fast Delivery</h3>
+                <p data-en="Delivered fresh to your doorstep in 4-5 days" data-hi="4-5 दिनों में आपके दरवाजे तक ताज़ा डिलीवरी">Delivered fresh to your doorstep in 4-5 days</p>
+            </div>
+            <div class="trust-item animate-on-scroll">
+                <div class="trust-icon">💚</div>
+                <h3 data-en="Health First" data-hi="स्वास्थ्य पहले">Health First</h3>
+                <p data-en="Formulated by expert nutritionists" data-hi="विशेषज्ञ पोषण विशेषज्ञों द्वारा तैयार">Formulated by expert nutritionists</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" data-en="Why Choose Organic Snacks Wala?" data-hi="ऑर्गेनिक स्नैक्स वाला क्यों चुनें?">Why Choose Organic Snacks Wala?</h2>
+            <p class="section-subtitle" data-en="Experience the perfect blend of tradition and health with our premium organic products" data-hi="हमारे प्रीमियम जैविक उत्पादों के साथ परंपरा और स्वास्थ्य का सही मिश्रण अनुभव करें">Experience the perfect blend of tradition and health with our premium organic products</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🌾</div>
+                <h3 class="feature-title" data-en="100% Organic Ingredients" data-hi="100% जैविक सामग्री">100% Organic Ingredients</h3>
+                <p class="feature-desc" data-en="Pure, natural ingredients from certified organic sources. No pesticides, no chemicals, no preservatives." data-hi="प्रमाणित जैविक स्रोतों से शुद्ध, प्राकृतिक सामग्री। कोई कीटनाशक नहीं, कोई रसायन नहीं, कोई परिरक्षक नहीं।">Pure, natural ingredients from certified organic sources. No pesticides, no chemicals, no preservatives.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">👨‍⚕️</div>
+                <h3 class="feature-title" data-en="Health Certified" data-hi="स्वास्थ्य प्रमाणित">Health Certified</h3>
+                <p class="feature-desc" data-en="Formulated by expert nutritionists for maximum health benefits and optimal nutrition." data-hi="अधिकतम स्वास्थ्य लाभ और इष्टतम पोषण के लिए विशेषज्ञ पोषण विशेषज्ञों द्वारा तैयार।">Formulated by expert nutritionists for maximum health benefits and optimal nutrition.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🏆</div>
+                <h3 class="feature-title" data-en="Years of Excellence" data-hi="वर्षों की उत्कृष्टता">Years of Excellence</h3>
+                <p class="feature-desc" data-en="Established brand with proven track record across India. Now serving Indore with pride." data-hi="भारत भर में सिद्ध ट्रैक रिकॉर्ड के साथ स्थापित ब्रांड। अब गर्व से इंदौर की सेवा कर रहे हैं।">Established brand with proven track record across India. Now serving Indore with pride.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🚚</div>
+                <h3 class="feature-title" data-en="Fresh Delivery" data-hi="ताज़ा डिलीवरी">Fresh Delivery</h3>
+                <p class="feature-desc" data-en="Handcrafted fresh to order. Delivered to your doorstep in premium eco-friendly packaging." data-hi="ऑर्डर के लिए ताज़ा हस्तनिर्मित। प्रीमियम पर्यावरण के अनुकूल पैकेजिंग में आपके दरवाजे तक पहुंचाया गया।">Handcrafted fresh to order. Delivered to your doorstep in premium eco-friendly packaging.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">🔬</div>
+                <h3 class="feature-title" data-en="Lab Tested Quality" data-hi="प्रयोगशाला परीक्षित गुणवत्ता">Lab Tested Quality</h3>
+                <p class="feature-desc" data-en="Every batch is lab-tested for purity and quality assurance before delivery." data-hi="डिलीवरी से पहले शुद्धता और गुणवत्ता आश्वासन के लिए हर बैच प्रयोगशाला-परीक्षित है।">Every batch is lab-tested for purity and quality assurance before delivery.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll">
+                <div class="feature-icon">💯</div>
+                <h3 class="feature-title" data-en="Money-Back Guarantee" data-hi="पैसे वापस गारंटी">Money-Back Guarantee</h3>
+                <p class="feature-desc" data-en="100% satisfaction guaranteed. Not happy? Get your money back, no questions asked." data-hi="100% संतुष्टि की गारंटी। खुश नहीं? अपने पैसे वापस पाएं, कोई सवाल नहीं पूछा गया।">100% satisfaction guaranteed. Not happy? Get your money back, no questions asked.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Preview -->
+<section class="products-preview">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" data-en="Our Premium Products" data-hi="हमारे प्रीमियम उत्पाद">Our Premium Products</h2>
+            <p class="section-subtitle" data-en="Handcrafted with love, packed with health benefits" data-hi="प्यार से हस्तनिर्मित, स्वास्थ्य लाभ से भरपूर">Handcrafted with love, packed with health benefits</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Products loaded from script.js -->
+        </div>
+
+        <div class="text-center" style="margin-top: 3rem;">
+            <button class="btn btn-primary" onclick="window.location.href='products.html'">
+                <span data-en="View All Products" data-hi="सभी उत्पाद देखें">View All Products</span>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Health Benefits Section -->
+<section class="health-benefits">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" data-en="Health Benefits of Organic Laddus" data-hi="जैविक लड्डू के स्वास्थ्य लाभ">Health Benefits of Organic Laddus</h2>
+            <p class="section-subtitle" data-en="Scientifically proven health benefits backed by research" data-hi="अनुसंधान द्वारा समर्थित वैज्ञानिक रूप से सिद्ध स्वास्थ्य लाभ">Scientifically proven health benefits backed by research</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">💪</div>
+                <h3 data-en="Boosts Energy Levels" data-hi="ऊर्जा स्तर बढ़ाता है">Boosts Energy Levels</h3>
+                <p data-en="Natural sugars and nutrients provide sustained energy throughout the day without crashes." data-hi="प्राकृतिक शर्करा और पोषक तत्व दिन भर निरंतर ऊर्जा प्रदान करते हैं बिना क्रैश के।">Natural sugars and nutrients provide sustained energy throughout the day without crashes.</p>
+            </div>
+
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">🦴</div>
+                <h3 data-en="Strengthens Bones & Joints" data-hi="हड्डियों और जोड़ों को मजबूत करता है">Strengthens Bones & Joints</h3>
+                <p data-en="Rich in calcium and minerals that support bone density and joint flexibility." data-hi="कैल्शियम और खनिजों से भरपूर जो हड्डियों के घनत्व और जोड़ों के लचीलेपन का समर्थन करते हैं।">Rich in calcium and minerals that support bone density and joint flexibility.</p>
+            </div>
+
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">🧠</div>
+                <h3 data-en="Enhances Brain Function" data-hi="मस्तिष्क कार्य को बढ़ाता है">Enhances Brain Function</h3>
+                <p data-en="Omega-3 fatty acids and antioxidants improve memory and cognitive performance." data-hi="ओमेगा-3 फैटी एसिड और एंटीऑक्सिडेंट स्मृति और संज्ञानात्मक प्रदर्शन में सुधार करते हैं।">Omega-3 fatty acids and antioxidants improve memory and cognitive performance.</p>
+            </div>
+
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">❤️</div>
+                <h3 data-en="Supports Heart Health" data-hi="हृदय स्वास्थ्य का समर्थन करता है">Supports Heart Health</h3>
+                <p data-en="Healthy fats help reduce bad cholesterol and support cardiovascular wellness." data-hi="स्वस्थ वसा खराब कोलेस्ट्रॉल को कम करने और हृदय स्वास्थ्य का समर्थन करने में मदद करती है।">Healthy fats help reduce bad cholesterol and support cardiovascular wellness.</p>
+            </div>
+
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">🛡️</div>
+                <h3 data-en="Boosts Immunity" data-hi="प्रतिरक्षा बढ़ाता है">Boosts Immunity</h3>
+                <p data-en="Packed with antioxidants that strengthen your immune system naturally." data-hi="एंटीऑक्सिडेंट से भरपूर जो आपकी प्रतिरक्षा प्रणाली को स्वाभाविक रूप से मजबूत करते हैं।">Packed with antioxidants that strengthen your immune system naturally.</p>
+            </div>
+
+            <div class="benefit-card animate-on-scroll">
+                <div class="benefit-icon">🌟</div>
+                <h3 data-en="Improves Digestion" data-hi="पाचन में सुधार करता है">Improves Digestion</h3>
+                <p data-en="Natural fiber content promotes healthy digestion and gut health." data-hi="प्राकृतिक फाइबर सामग्री स्वस्थ पाचन और आंत स्वास्थ्य को बढ़ावा देती है।">Natural fiber content promotes healthy digestion and gut health.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section class="booking-section" id="bookingSection">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" style="color: white;" data-en="Book Your Order" data-hi="अपना ऑर्डर बुक करें">Book Your Order</h2>
+            <p class="section-subtitle" style="color: rgba(255,255,255,0.9);" data-en="Simple 3-step booking process with instant confirmation" data-hi="तत्काल पुष्टि के साथ सरल 3-चरणीय बुकिंग प्रक्रिया">Simple 3-step booking process with instant confirmation</p>
+        </div>
+
+        <div class="booking-steps">
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">1</div>
+                <h3 class="step-title" data-en="Select Products" data-hi="उत्पाद चुनें">Select Products</h3>
+                <p class="step-desc" data-en="Choose your products and quantities. Add multiple items to cart." data-hi="अपने उत्पाद और मात्रा चुनें। कार्ट में कई आइटम जोड़ें।">Choose your products and quantities. Add multiple items to cart.</p>
+            </div>
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">2</div>
+                <h3 class="step-title" data-en="Fill Details" data-hi="विवरण भरें">Fill Details</h3>
+                <p class="step-desc" data-en="Enter your contact and delivery information." data-hi="अपनी संपर्क और डिलीवरी जानकारी दर्ज करें।">Enter your contact and delivery information.</p>
+            </div>
+            <div class="step-card animate-on-scroll">
+                <div class="step-number">3</div>
+                <h3 class="step-title" data-en="Get Confirmation" data-hi="पुष्टि प्राप्त करें">Get Confirmation</h3>
+                <p class="step-desc" data-en="Receive QR code and delivery details on WhatsApp." data-hi="व्हाट्सएप पर क्यूआर कोड और डिलीवरी विवरण प्राप्त करें।">Receive QR code and delivery details on WhatsApp.</p>
+            </div>
+        </div>
+
+        <div class="booking-form-container animate-on-scroll">
+            <form class="booking-form" id="bookingForm" onsubmit="submitBooking(event)">
+                <div id="bookingAlerts"></div>
+
+                <!-- Customer Details -->
+                <div class="form-section">
+                    <h3 class="form-section-title" data-en="👤 Customer Information" data-hi="👤 ग्राहक जानकारी">👤 Customer Information</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label data-en="Full Name *" data-hi="पूरा नाम *">Full Name *</label>
+                            <input type="text" id="customerName" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label data-en="WhatsApp Number *" data-hi="व्हाट्सएप नंबर *">WhatsApp Number *</label>
+                            <input type="tel" id="customerPhone" placeholder="98XXXXXXXX" pattern="[0-9]{10}" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label data-en="Complete Delivery Address *" data-hi="पूरा डिलीवरी पता *">Complete Delivery Address *</label>
+                        <textarea id="deliveryAddress" rows="3" placeholder="House No, Street, Area, Landmark, City" required></textarea>
+                    </div>
+                </div>
+
+                <!-- Product Selection -->
+                <div class="form-section">
+                    <h3 class="form-section-title" data-en="🛍️ Product Selection" data-hi="🛍️ उत्पाद चयन">🛍️ Product Selection</h3>
+                    
+                    <div id="productsList">
+                        <div class="product-selection-item" data-index="0">
+                            <div class="form-row">
+                                <div class="form-group" style="flex: 2;">
+                                    <label data-en="Select Product *" data-hi="उत्पाद चुनें *">Select Product *</label>
+                                    <select class="product-select" required onchange="calculateBookingTotal()">
+                                        <option value="">Choose product...</option>
+                                        <option value="Meethi Ke Laddu|2000">Meethi Ke Laddu - ₹2,000/kg</option>
+                                        <option value="Gond Ke Laddu|2000">Gond Ke Laddu - ₹2,000/kg</option>
+                                        <option value="Sott Ke Laddu|2000">Sott Ke Laddu - ₹2,000/kg</option>
+                                        <option value="Khajur Ke Laddu|2000">Khajur Ke Laddu - ₹2,000/kg</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label data-en="Quantity (KG) *" data-hi="मात्रा (किलो) *">Quantity (KG) *</label>
+                                    <div class="quantity-selector">
+                                        <button type="button" class="qty-btn" onclick="changeQuantity(0, -1)">−</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="50" onchange="calculateBookingTotal()" required>
+                                        <button type="button" class="qty-btn" onclick="changeQuantity(0, 1)">+</button>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>&nbsp;</label>
+                                    <button type="button" class="btn-remove" onclick="removeProductItem(0)" style="display: none;">
+                                        <span>🗑️</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-add-product" onclick="addProductItem()">
+                        <span data-en="+ Add Another Product" data-hi="+ एक और उत्पाद जोड़ें">+ Add Another Product</span>
+                    </button>
+                </div>
+
+                <!-- Discount Banner -->
+                <div class="discount-banner">
+                    <div class="discount-icon">🎁</div>
+                    <div class="discount-content">
+                        <strong data-en="Special Offer:" data-hi="विशेष प्रस्ताव:">Special Offer:</strong>
+                        <span data-en="Order 2KG or more (any combination) and get 10% OFF automatically!" data-hi="2 किलो या अधिक (कोई भी संयोजन) ऑर्डर करें और स्वचालित रूप से 10% छूट पाएं!">Order 2KG or more (any combination) and get 10% OFF automatically!</span>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <div class="summary-row">
+                        <span data-en="Total Weight:" data-hi="कुल वजन:">Total Weight:</span>
+                        <strong><span id="totalWeight">0</span> kg</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span data-en="Subtotal:" data-hi="उप-योग:">Subtotal:</span>
+                        <span>₹<span id="subtotalAmount">0</span></span>
+                    </div>
+                    <div class="summary-row discount-row" id="discountRow" style="display: none;">
+                        <span data-en="Discount (10%):" data-hi="छूट (10%):">Discount (10%):</span>
+                        <span class="discount-value">- ₹<span id="discountAmount">0</span></span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span data-en="Total Amount:" data-hi="कुल राशि:">Total Amount:</span>
+                        <strong class="total-value">₹<span id="totalAmount">0</span></strong>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                    <span data-en="Confirm Booking & Get QR Code 🎉" data-hi="बुकिंग की पुष्टि करें और क्यूआर कोड प्राप्त करें 🎉">Confirm Booking & Get QR Code 🎉</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" data-en="What Our Customers Say" data-hi="हमारे ग्राहक क्या कहते हैं">What Our Customers Say</h2>
+            <p class="section-subtitle" data-en="Real experiences from real people" data-hi="वास्तविक लोगों के वास्तविक अनुभव">Real experiences from real people</p>
+        </div>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text" data-en='"Finally found authentic organic laddus in Indore! The quality is exceptional and you can actually taste the purity. Worth every rupee!"' data-hi='"आखिरकार इंदौर में प्रामाणिक जैविक लड्डू मिल गए! गुणवत्ता असाधारण है और आप वास्तव में शुद्धता का स्वाद ले सकते हैं। हर रुपये के लायक!"'>"Finally found authentic organic laddus in Indore! The quality is exceptional and you can actually taste the purity. Worth every rupee!"</p>
+                <div class="testimonial-author">
+                    <strong>Priya Sharma</strong>
+                    <span>Indore</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text" data-en='"Ordered Gond ke laddu for my mother. She loves them! The health benefits are clearly visible. Highly recommended for elderly people."' data-hi='"मेरी माँ के लिए गोंद के लड्डू ऑर्डर किए। उन्हें बहुत पसंद आया! स्वास्थ्य लाभ स्पष्ट रूप से दिखाई दे रहे हैं। बुजुर्ग लोगों के लिए अत्यधिक अनुशंसित।"'>"Ordered Gond ke laddu for my mother. She loves them! The health benefits are clearly visible. Highly recommended for elderly people."</p>
+                <div class="testimonial-author">
+                    <strong>Rahul Verma</strong>
+                    <span>Indore</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text" data-en='"Best investment in my family\'s health. No artificial ingredients, just pure organic goodness. The delivery was prompt too!"' data-hi='"मेरे परिवार के स्वास्थ्य में सबसे अच्छा निवेश। कोई कृत्रिम सामग्री नहीं, बस शुद्ध जैविक अच्छाई। डिलीवरी भी तुरंत थी!"'>"Best investment in my family's health. No artificial ingredients, just pure organic goodness. The delivery was prompt too!"</p>
+                <div class="testimonial-author">
+                    <strong>Anjali Patel</strong>
+                    <span>Indore</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq-section">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले प्रश्न">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span data-en="What makes your laddus 100% organic?" data-hi="आपके लड्डू 100% जैविक क्या बनाता है?">What makes your laddus 100% organic?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p data-en="All our ingredients are sourced from certified organic farms with zero pesticides, zero chemicals, and zero artificial additives. Every batch is lab-tested for purity." data-hi="हमारी सभी सामग्री प्रमाणित जैविक फार्मों से प्राप्त की जाती है शून्य कीटनाशकों, शून्य रसायनों और शून्य कृत्रिम योजकों के साथ। शुद्धता के लिए हर बैच प्रयोगशाला-परीक्षित है।">All our ingredients are sourced from certified organic farms with zero pesticides, zero chemicals, and zero artificial additives. Every batch is lab-tested for purity.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span data-en="How long does delivery take?" data-hi="डिलीवरी में कितना समय लगता है?">How long does delivery take?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p data-en="We deliver within 4-5 days across Indore. Exact delivery details will be sent to your registered WhatsApp number after booking confirmation." data-hi="हम इंदौर भर में 4-5 दिनों के भीतर डिलीवर करते हैं। बुकिंग पुष्टि के बाद आपके पंजीकृत व्हाट्सएप नंबर पर सटीक डिलीवरी विवरण भेजे जाएंगे।">We deliver within 4-5 days across Indore. Exact delivery details will be sent to your registered WhatsApp number after booking confirmation.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span data-en="What is your discount policy?" data-hi="आपकी छूट नीति क्या है?">What is your discount policy?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p data-en="Get automatic 10% discount when you order 2KG or more - regardless of whether it's one product or multiple products. The discount applies to your total order." data-hi="जब आप 2 किलो या अधिक ऑर्डर करते हैं तो स्वचालित 10% छूट प्राप्त करें - चाहे यह एक उत्पाद हो या कई उत्पाद। छूट आपके कुल ऑर्डर पर लागू होती है।">Get automatic 10% discount when you order 2KG or more - regardless of whether it's one product or multiple products. The discount applies to your total order.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span data-en="What is the shelf life of your laddus?" data-hi="आपके लड्डू की शेल्फ लाइफ क्या है?">What is the shelf life of your laddus?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p data-en="Our laddus stay fresh for 30-45 days when stored in an airtight container in a cool, dry place. Refrigeration extends freshness up to 60 days." data-hi="हमारे लड्डू 30-45 दिनों तक ताज़ा रहते हैं जब ठंडी, सूखी जगह में एयरटाइट कंटेनर में संग्रहीत किया जाता है। प्रशीतन ताजगी को 60 दिनों तक बढ़ाता है।">Our laddus stay fresh for 30-45 days when stored in an airtight container in a cool, dry place. Refrigeration extends freshness up to 60 days.</p>
+                </div>
+            </div>
+
+            <div class="faq-item animate-on-scroll">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span data-en="Do you have a return policy?" data-hi="क्या आपके पास रिटर्न पॉलिसी है?">Do you have a return policy?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p data-en="Yes! We offer 100% money-back guarantee if you're not satisfied with the quality. Contact us within 24 hours of delivery for returns or exchanges." data-hi="हाँ! यदि आप गुणवत्ता से संतुष्ट नहीं हैं तो हम 100% पैसे वापस गारंटी प्रदान करते हैं। रिटर्न या एक्सचेंज के लिए डिलीवरी के 24 घंटे के भीतर हमसे संपर्क करें।">Yes! We offer 100% money-back guarantee if you're not satisfied with the quality. Contact us within 24 hours of delivery for returns or exchanges.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-content animate-on-scroll">
+            <h2 data-en="Ready to Choose Health Over Money?" data-hi="स्वास्थ्य को पैसे से ऊपर चुनने के लिए तैयार हैं?">Ready to Choose Health Over Money?</h2>
+            <p data-en="Start your journey towards better health with our premium organic laddus" data-hi="हमारे प्रीमियम जैविक लड्डू के साथ बेहतर स्वास्थ्य की ओर अपनी यात्रा शुरू करें">Start your journey towards better health with our premium organic laddus</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToBooking()">
+                    <span data-en="Book Your Order Now" data-hi="अभी अपना ऑर्डर बुक करें">Book Your Order Now</span>
+                </button>
+                <a href="https://wa.me/918629933125" class="btn btn-secondary" target="_blank">
+                    <span data-en="Chat on WhatsApp" data-hi="व्हाट्सएप पर चैट करें">Chat on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/918629933125" target="_blank" class="whatsapp-float" title="Chat on WhatsApp">
+    💬
+</a>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo" data-en="Organic Snacks Wala" data-hi="ऑर्गेनिक स्नैक्स वाला">Organic Snacks Wala</div>
+            <p data-en="100% Organic • Premium Quality • Zero Compromise on Health" data-hi="100% जैविक • प्रीमियम गुणवत्ता • स्वास्थ्य पर कोई समझौता नहीं">100% Organic • Premium Quality • Zero Compromise on Health</p>
+            
+            <div class="footer-links">
+                <a href="index.html" data-en="Home" data-hi="होम">Home</a>
+                <a href="products.html" data-en="Products" data-hi="उत्पाद">Products</a>
+                <a href="about.html" data-en="About" data-hi="हमारे बारे में">About</a>
+                <a href="contact.html" data-en="Contact" data-hi="संपर्क">Contact</a>
+            </div>
+
+            <div class="footer-contact">
+                <p>📱 <a href="https://wa.me/918629933125">+91-8629933125</a></p>
+                <p>📧 <a href="mailto:info@organicsnackswala.com">info@organicsnackswala.com</a></p>
+                <p data-en="📍 Indore, Madhya Pradesh, India" data-hi="📍 इंदौर, मध्य प्रदेश, भारत">📍 Indore, Madhya Pradesh, India</p>
+            </div>
+
+            <p class="footer-copyright">
+                <span data-en="© 2024 Organic Snacks Wala. All rights reserved." data-hi="© 2024 ऑर्गेनिक स्नैक्स वाला। सर्वाधिकार सुरक्षित।">© 2024 Organic Snacks Wala. All rights reserved.</span><br>
+                <em style="color: var(--accent-light);" data-en="Choose Health Over Money 🌿" data-hi="पैसे से ज्यादा स्वास्थ्य चुनें 🌿">Choose Health Over Money 🌿</em>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- Cart Modal -->
+<div id="cartModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 data-en="🛒 Your Cart" data-hi="🛒 आपकी कार्ट">🛒 Your Cart</h2>
+            <button class="close-btn" onclick="closeCart()">&times;</button>
+        </div>
+        <div id="cartItems" class="cart-items">
+            <p class="empty-cart" data-en="Your cart is empty. Start adding some healthy goodness!" data-hi="आपकी कार्ट खाली है। कुछ स्वस्थ अच्छाई जोड़ना शुरू करें!">Your cart is empty. Start adding some healthy goodness!</p>
+        </div>
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span data-en="Total Weight:" data-hi="कुल वजन:">Total Weight:</span>
+                <strong><span id="cartTotalWeight">0</span> kg</strong>
+            </div>
+            <div class="summary-row">
+                <span data-en="Subtotal:" data-hi="उप-योग:">Subtotal:</span>
+                <span>₹<span id="cartSubtotal">0</span></span>
+            </div>
+            <div class="summary-row discount-row" id="cartDiscountRow" style="display: none;">
+                <span data-en="Discount (10%):" data-hi="छूट (10%):">Discount (10%):</span>
+                <span class="discount-value">- ₹<span id="cartDiscount">0</span></span>
+            </div>
+            <div class="summary-row total-row">
+                <span data-en="Total:" data-hi="कुल:">Total:</span>
+                <strong class="total-value">₹<span id="cartTotal">0</span></strong>
+            </div>
+            <button class="btn btn-primary btn-block" onclick="proceedToBooking()">
+                <span data-en="Proceed to Booking" data-hi="बुकिंग के लिए आगे बढ़ें">Proceed to Booking</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div id="confirmModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 data-en="✅ Booking Confirmed!" data-hi="✅ बुकिंग की पुष्टि!">✅ Booking Confirmed!</h2>
+            <button class="close-btn" onclick="closeConfirmation()">&times;</button>
+        </div>
+        <div class="confirm-content">
+            <div class="alert alert-success">
+                <strong data-en="🎉 Thank you for your order!" data-hi="🎉 आपके ऑर्डर के लिए धन्यवाद!">🎉 Thank you for your order!</strong><br>
+                <span data-en="Your booking has been confirmed successfully." data-hi="आपकी बुकिंग सफलतापूर्वक पुष्टि की गई है।">Your booking has been confirmed successfully.</span>
+            </div>
+
+            <div class="qr-display">
+                <h3 data-en="Your Booking QR Code" data-hi="आपका बुकिंग क्यूआर कोड">Your Booking QR Code</h3>
+                <div class="qr-code">📱</div>
+                <p class="qr-text" data-en="Scan this code for order tracking" data-hi="ऑर्डर ट्रैकिंग के लिए इस कोड को स्कैन करें">Scan this code for order tracking</p>
+            </div>
+
+            <div class="booking-summary" id="confirmationSummary">
+                <!-- Summary will be populated by JS -->
+            </div>
+
+            <div class="delivery-info">
+                <div class="info-box">
+                    <div class="info-icon">📦</div>
+                    <div class="info-content">
+                        <h4 data-en="Delivery Timeline" data-hi="डिलीवरी समयरेखा">Delivery Timeline</h4>
+                        <p data-en="Your order will be delivered within 4-5 days" data-hi="आपका ऑर्डर 4-5 दिनों के भीतर डिलीवर किया जाएगा">Your order will be delivered within 4-5 days</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <div class="info-icon">💬</div>
+                    <div class="info-content">
+                        <h4 data-en="WhatsApp Confirmation" data-hi="व्हाट्सएप पुष्टि">WhatsApp Confirmation</h4>
+                        <p data-en="Exact delivery details will be sent to your registered WhatsApp number" data-hi="आपके पंजीकृत व्हाट्सएप नंबर पर सटीक डिलीवरी विवरण भेजे जाएंगे">Exact delivery details will be sent to your registered WhatsApp number</p>
+                    </div>
+                </div>
+                <div class="info-box">
+                    <div class="info-icon">📱</div>
+                    <div class="info-content">
+                        <h4 data-en="Send Screenshot" data-hi="स्क्रीनशॉट भेजें">Send Screenshot</h4>
+                        <p data-en="Please send this QR code screenshot on WhatsApp" data-hi="कृपया इस क्यूआर कोड स्क्रीनशॉट को व्हाट्सएप पर भेजें">Please send this QR code screenshot on WhatsApp</p>
+                        <a href="https://wa.me/918629933125" class="btn btn-success" target="_blank">
+                            <span data-en="Send on WhatsApp" data-hi="व्हाट्सएप पर भेजें">Send on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary btn-block" onclick="closeConfirmation()">
+                <span data-en="Close" data-hi="बंद करें">Close</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</file>
